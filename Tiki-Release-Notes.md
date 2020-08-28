@@ -13,9 +13,11 @@
 | Z   | Move 1 Square Bottom Left  | Forward View |
 | X   | Move 1 Square Borrom       | Forward View |
 | C   | Move 1 Square Bottom Right | Forward View |
+| R   | Move 1 Square Bottom Right | Forward View |
+| F   | Move 1 Square Bottom Right | Forward View |
 |     |                            |              |
-| R   | Waypoints                  | Overhead View |
-| F   | Click To Move              | Overhead View |
+| Y   | Waypoints                  | Overhead View |
+| H   | Click To Move              | Overhead View |
 | V   | Pathways                   | Overhead View |
 | B   | Distances                  | Overhead View |
 | G   | Grid Overlay               | Overhead View |
