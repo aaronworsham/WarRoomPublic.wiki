@@ -19,8 +19,9 @@
 | V   | Pathways                   | Overhead View |
 | T   | Distances                  | Overhead View |
 | G   | Grid Overlay               | Overhead View |
-| 1   | First Person Camera        | Overhead View |
-| 2   | Third Person Camera        | Overhead View |
-| 3   | Deep Camera                | Overhead View |
-| 4   | Iso Camera                 | Overhead View |
-| 5   | Top Down Camera            | Overhead View |
+| B   | Target                     | Forward Mode  |
+| 1   | First Person Camera        | |
+| 2   | Third Person Camera        | |
+| 3   | Deep Camera                | |
+| 4   | Iso Camera                 | |
+| 5   | Top Down Camera            | |
