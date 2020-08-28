@@ -17,9 +17,9 @@
 | R   | Waypoints                  | Overhead View |
 | F   | Click To Move              | Overhead View |
 | V   | Pathways                   | Overhead View |
-| T   | Distances                  | Overhead View |
+| B   | Distances                  | Overhead View |
 | G   | Grid Overlay               | Overhead View |
-| B   | Target                     | Forward Mode  |
+| T   | Target                     | Forward Mode  |
 |     |                            |              |
 | 1   | First Person Camera        | |
 | 2   | Third Person Camera        | |
