@@ -13,13 +13,14 @@
 | Z   | Move 1 Square Bottom Left  | Forward View |
 | X   | Move 1 Square Borrom       | Forward View |
 | C   | Move 1 Square Bottom Right | Forward View |
-| W   | Move 1 Square Top          | Forward View |
+|     |                            |              |
 | R   | Waypoints                  | Overhead View |
 | F   | Click To Move              | Overhead View |
 | V   | Pathways                   | Overhead View |
 | T   | Distances                  | Overhead View |
 | G   | Grid Overlay               | Overhead View |
 | B   | Target                     | Forward Mode  |
+|     |                            |              |
 | 1   | First Person Camera        | |
 | 2   | Third Person Camera        | |
 | 3   | Deep Camera                | |
