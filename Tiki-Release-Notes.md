@@ -1,3 +1,7 @@
+# Tika Verson .01 Release Notes
+
+## Keyboard Bindings
+
 | Key | Function                   | View Mode Required |
 | ----|----------------------------|--------------| 
 | Q   | Move 1 Square Top Left     | Forward View |
