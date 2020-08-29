@@ -20,8 +20,8 @@
 | A   | Move 1 Square Left         |  |
 | D   | Move 1 Square Right        |  |
 | S   | Move 1 Square Back         |  |
-| Q   | Rotate Camera Left                |  |
-| E   | Rotate Camera Right               |  |
+| Q   | Rotate player Left                |  |
+| E   | Rotate player Right               |  |
 | T   | Target                     | Enter Target Mode  |
 | M1  | Rotate Camera              | Hold Right Mouse to rotate camera independent of direction facing|
 | G   | Grid Overlay Toggle        | Toggle an Overlay Grid 10m x 10m |
