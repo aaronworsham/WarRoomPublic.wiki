@@ -31,10 +31,10 @@
 
 | Key | Function                   | Notes |
 | ----|----------------------------|--------------|
-| W   | Zoom Camera In        | | 
-| A   | Pan Camera Left           |  |
-| D   | Pan Camera Right          |  |
-| S   | Zoom Camera Out       |  |
+| W   | Zoom Camera In             | | 
+| A   | Pan Camera Left            |Clamped to 15m left of player  |
+| D   | Pan Camera Right           |Clamped to 15m right of player  |
+| S   | Zoom Camera Out            |  |
 | Q   | Rotate Camera Left                | 90 degree rotation |
 | E   | Rotate Camera Right               | 90 degree rotation |
 | Y   | Toggle Waypoint Mode       | Toggle a Waypoint setter cursor |
