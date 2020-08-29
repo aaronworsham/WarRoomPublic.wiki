@@ -2,24 +2,91 @@
 
 ## Keyboard Bindings
 
-| Key | Function                   | View Mode Required |
-| ----|----------------------------|--------------| 
-| W   | Move 1 Square Forward      | Forward View | 
-| A   | Move 1 Square Left         | Forward View |
-| D   | Move 1 Square Right        | Forward View |
-| S   | Move 1 Square Back         | Forward View |
-| Q   | Rotate Left                | Forward View |
-| E   | Rotate Right               | Forward View |
-|     |                            |              |
-| Y   | Waypoints                  | Overhead View |
-| H   | Click To Move              | Overhead View |
-| V   | Pathways                   | Overhead View |
-| B   | Distances                  | Overhead View |
-| G   | Grid Overlay               | Overhead View |
-| T   | Target                     | Forward Mode  |
-|     |                            |              |
+### Camera Controls
+
+| Key | Function                   | Notes |
+| ----|----------------------------|--------------|
 | 1   | First Person Camera        | |
 | 2   | Third Person Camera        | |
 | 3   | Deep Camera                | |
 | 4   | Iso Camera                 | |
 | 5   | Top Down Camera            | |
+
+### Forward Camera View (1st Person camera, 3rd Person Camera, Deep Camera)
+
+| Key | Function                   | Notes |
+| ----|----------------------------|--------------| 
+| W   | Move 1 Square Forward      | Forward relative to direction facing | 
+| A   | Move 1 Square Left         |  |
+| D   | Move 1 Square Right        |  |
+| S   | Move 1 Square Back         |  |
+| Q   | Rotate Left                |  |
+| E   | Rotate Right               |  |
+| T   | Target                     | Enter Target Mode  |
+| M1  | Rotate Camera              | Hold Right Mouse to rotate camera independent of direction facing|
+| G   | Grid Overlay Toggle        | Toggle an Overlay Grid 10m x 10m |
+
+
+### Overhead View (Iso Camera, Top Down Camera)
+
+| Key | Function                   | Notes |
+| ----|----------------------------|--------------|
+| W   | Move Camera Forward        | Movement distance clamped to player location | 
+| A   | Move Camera Left           |  |
+| D   | Move Camera Right          |  |
+| S   | Move Camera Back           |  |
+| Q   | Rotate Left                | 90 degree rotation |
+| E   | Rotate Right               | 90 degree rotation |
+| Y   | Toggle Waypoint Mode       | Toggle a Waypoint setter cursor |
+| H   | Toggle Click To Move Mode  | Toggle a Click To Move cursor |
+| V   | Toggle Pathways Overlay    | Show a pathway to the cursor or waypoint|
+| B   | Toggle Distances Overlay   | Show the distance from player to cursor and waypoint|
+| G   | Toggle Grid Overlay        | Toggle an Overlay Grid 10m x 10m |
+
+## Modes and Overlays
+
+### Target Mode
+_Forward View Only_
+
+When in Target mode, the player can select a Token to add to their family.  In this release, only one token in a family is supported.  In future releases we will support up to 24.  Once selected, your player will have authority over the token and can move them
+
+| Key | Function                   | Notes |
+| ----|----------------------------|--------------|
+| T   | Toggle Mode on or off      | | 
+| M0   | Select at Token           | Left Mouse button to select a token to add to family | 
+
+### Waypoint Mode
+_Overhead Mode Only_
+
+When in Waypoint Mode, the player can place a Waypoint marker in Game Space for them and others to see.  In this release, only one Waypoint is supported.  In future releases we will support up to 8.  Once placed, you can use the waypoint to move to, to measure distance, and to set a path.
+
+| Key | Function                   | Notes |
+| ----|----------------------------|--------------|
+| Y   | Toggle Mode on or off      |  | 
+| M0   | Place a Waypoint           |  | 
+| M1  | Remove current Waypoint     |  |
+
+### Click to Move Mode
+_Overhead Mode Only_
+
+When in Click to Move mode, the player can select a point in Game Space to move their player/token.  While moving, no additional Click to Move actions are heard.  
+
+| Key | Function                   | Notes |
+| ----|----------------------------|--------------|
+| H   | Toggle Mode on or off      |  | 
+| M0  | Move to Location           |  | 
+
+### Pathway Overlay
+_Overhead View Only_
+
+While visible, the Pathway Overlay will show a line from the player to the waypoint, if exists, or to the cursor.
+
+### Distance Overlay
+_Overhead View Only_
+
+While visible, the Distance Overlay will show the distance in meters to a waypoint, if exists, and to the cursor.
+
+### Grid Overlay
+_All Views_
+
+While visible, the Grid Overlay will show a grid of 10m x 10m centered around the player.  This Grid will repaint after each move.  For this release the grid only supports a flat plane at the current level of the player, so it will clip into any walkable surfaces at an up angle.
