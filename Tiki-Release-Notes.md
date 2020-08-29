@@ -31,12 +31,14 @@
 
 | Key | Function                   | Notes |
 | ----|----------------------------|--------------|
-| W   | Zoom Camera In             | | 
+| W   | Pan Camera Forward         | | 
 | A   | Pan Camera Left            |Clamped to 15m left of player  |
 | D   | Pan Camera Right           |Clamped to 15m right of player  |
-| S   | Zoom Camera Out            |  |
+| S   | Pan Camera Back            |  |
 | Q   | Rotate Camera Left                | 90 degree rotation |
 | E   | Rotate Camera Right               | 90 degree rotation |
+| Z   | Zoom Camera In                | 90 degree rotation |
+| X   | Zoom Camera Out               | 90 degree rotation |
 | Y   | Toggle Waypoint Mode       | Toggle a Waypoint setter cursor |
 | H   | Toggle Click To Move Mode  | Toggle a Click To Move cursor |
 | V   | Toggle Pathways Overlay    | Show a pathway to the cursor or waypoint|
