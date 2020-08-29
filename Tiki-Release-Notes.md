@@ -44,6 +44,16 @@
 | G   | Toggle Grid Overlay        | Toggle an Overlay Grid 10m x 10m |
 
 
+### Movement
+
+## Key Movements
+
+WASD movement always move the player/token relative to the direction facing.  Use QE to change the facing direction.  At this time, Key Movements **cannot** be used to move up and down stairs.  Use Click To Move for elevation changes.
+
+## Click to Move
+
+In Overhead View, use the [H] button to enter Click to Move mode.  Once clicked, you cannot alter a movement at this time.  Click To Move can be used to change elevation, such as stairs.
+
 
 ## Modes and Overlays
 
