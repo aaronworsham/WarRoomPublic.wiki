@@ -35,8 +35,8 @@
 | A   | Pan Camera Left           |  |
 | D   | Pan Camera Right          |  |
 | S   | Zoom Camera Out       |  |
-| Q   | Rotate Left                | 90 degree rotation |
-| E   | Rotate Right               | 90 degree rotation |
+| Q   | Rotate Camera Left                | 90 degree rotation |
+| E   | Rotate Camera Right               | 90 degree rotation |
 | Y   | Toggle Waypoint Mode       | Toggle a Waypoint setter cursor |
 | H   | Toggle Click To Move Mode  | Toggle a Click To Move cursor |
 | V   | Toggle Pathways Overlay    | Show a pathway to the cursor or waypoint|
