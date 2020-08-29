@@ -43,6 +43,8 @@
 | B   | Toggle Distances Overlay   | Show the distance from player to cursor and waypoint|
 | G   | Toggle Grid Overlay        | Toggle an Overlay Grid 10m x 10m |
 
+
+
 ## Modes and Overlays
 
 ### Target Mode
