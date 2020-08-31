@@ -1,7 +1,13 @@
 # Tika Verson .01 Release Notes
 
 ## Setting Expectations
-The Tika release is a very early Pre-Alpha build.  It's job is to test out the basic ideas behind features.  It is about as rough as you can have for a release and still have people test is.  War Room's current roadmap has another year of work at least before Beta, just to give an idea of how early this build is.  Though Tika represents over 300+ hours of work so far and so I am proud to show off what I have been working on, even if its not pretty.
+The Tika release is a very early Pre-Alpha build.  It's job is to test out the basic ideas behind features.  The three things I what to test in this build are
+
+1. Network Connectivity and Shared State - Does everyone see the same things?
+1. Movement - are the different movement options generally working for people?
+1. Camera - do the camera options work for people?
+
+It is about as rough as you can have for a release and still have people test is.  War Room's current roadmap has another year of work at least before Beta, just to give an idea of how early this build is.  Though Tika represents over 300+ hours of work so far and so I am proud to show off what I have been working on, even if its not pretty.
 
 
 ## Keyboard Bindings
